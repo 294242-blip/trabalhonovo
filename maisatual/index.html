@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Guilherme Rabelini — Portfólio</title>
+    <meta name="description" content="Portfólio de Guilherme Rabelini, estudante de Desenvolvimento de Sistemas. HTML, CSS, JavaScript, Java e MySQL.">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="bg-glow" aria-hidden="true"></div>
+
+    <header class="nav">
+        <a class="logo" href="/maisatual/index.html"><span class="logo-bracket">&lt;</span>Guilherme Rabelini<span class="logo-bracket">/&gt;</span></a>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav id="navMenu">
+            <a href="#sobre"><span class="nav-index">01.</span> Sobre</a>
+            <a href="#habilidades"><span class="nav-index">02.</span> Habilidades</a>
+            <a href="#projetos"><span class="nav-index">03.</span> Projetos</a>
+            <a href="#contato" class="nav-cta"><span class="nav-index">04.</span> Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-text">
+                <p class="eyebrow">// ola, meu nome eh</p>
+                <h1>Guilherme<br>Rabelini<span class="cursor-dot">.</span></h1>
+                <p class="hero-role">Estudante de <strong>Desenvolvimento de Sistemas</strong> construindo interfaces e sistemas do zero.</p>
+                <p class="hero-desc">Curto transformar ideias em telas funcionais — do primeiro <code>&lt;div&gt;</code> até a query no banco de dados.</p>
+                <div class="hero-actions">
+                    <a href="#projetos" class="btn btn-primary">Ver projetos</a>
+                    <a href="#contato" class="btn btn-ghost">Entrar em contato</a>
+                </div>
+            </div>
+
+            <div class="hero-editor" aria-hidden="true">
+                <div class="editor-window">
+                    <div class="editor-topbar">
+                        <span class="dot dot-red"></span>
+                        <span class="dot dot-yellow"></span>
+                        <span class="dot dot-green"></span>
+                        <span class="editor-filename">sobre-mim.js</span>
+                    </div>
+                    <pre class="editor-body"><code id="typedCode"></code><span class="typing-cursor">|</span></pre>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="sobre">
+            <p class="eyebrow eyebrow-center">// sobre-mim</p>
+            <div class="sobre-inner">
+                <div class="foto">
+                    <img src="img/perfil.jpg" alt="Foto de perfil de Guilherme Rabelini" loading="lazy">
+                </div>
+
+                <div class="texto">
+                    <h2>Quem sou eu</h2>
+                    <p>
+                        Olá! Meu nome é Guilherme e sou estudante de Desenvolvimento de Sistemas.
+                        Gosto de criar sites modernos, aprender novas tecnologias e desenvolver
+                        projetos utilizando HTML, CSS, JavaScript e Java.
+                    </p>
+                    <p>
+                        Estou sempre em busca de novos desafios que me ajudem a evoluir como
+                        desenvolvedor, unindo lógica de programação com um olhar atento para
+                        design e experiência do usuário.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="habilidades" class="skills">
+            <p class="eyebrow eyebrow-center">// habilidades</p>
+            <h2 class="section-title">Minhas Habilidades</h2>
+
+            <div class="cards skills-grid">
+                <div class="card skill-card">
+                    <div class="skill-head">
+                        <i class="fa-brands fa-html5"></i>
+                        <span>HTML</span>
+                        <span class="skill-percent">100%</span>
+                    </div>
+                    <div class="skill-bar"><div class="skill-fill" data-fill="100"></div></div>
+                </div>
+
+                <div class="card skill-card">
+                    <div class="skill-head">
+                        <i class="fa-brands fa-css3-alt"></i>
+                        <span>CSS</span>
+                        <span class="skill-percent">80%</span>
+                    </div>
+                    <div class="skill-bar"><div class="skill-fill" data-fill="80"></div></div>
+                </div>
+
+                <div class="card skill-card">
+                    <div class="skill-head">
+                        <i class="fa-brands fa-square-js"></i>
+                        <span>JavaScript</span>
+                        <span class="skill-percent">80%</span>
+                    </div>
+                    <div class="skill-bar"><div class="skill-fill" data-fill="80"></div></div>
+                </div>
+
+                <div class="card skill-card">
+                    <div class="skill-head">
+                        <i class="fa-brands fa-java"></i>
+                        <span>Java</span>
+                        <span class="skill-percent">80%</span>
+                    </div>
+                    <div class="skill-bar"><div class="skill-fill" data-fill="80"></div></div>
+                </div>
+
+                <div class="card skill-card">
+                    <div class="skill-head">
+                        <i class="fa-solid fa-database"></i>
+                        <span>MySQL</span>
+                        <span class="skill-percent">100%</span>
+                    </div>
+                    <div class="skill-bar"><div class="skill-fill" data-fill="100"></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projetos" class="projects">
+            <p class="eyebrow eyebrow-center">// projetos</p>
+            <h2 class="section-title">Projetos</h2>
+
+            <div class="cards projects-grid">
+                <article class="card project-card">
+                    <div class="project-top">
+                        <i class="fa-solid fa-folder-open"></i>
+                        <div class="project-links">
+                            <a href="#" aria-label="Repositório no GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="#" aria-label="Ver demonstração"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                    <h3>Projeto 1</h3>
+                    <p>Descrição breve do projeto: qual problema ele resolve e como foi construído.</p>
+                    <div class="tags">
+                        <span>HTML</span><span>CSS</span><span>JS</span>
+                    </div>
+                </article>
+
+                <article class="card project-card">
+                    <div class="project-top">
+                        <i class="fa-solid fa-folder-open"></i>
+                        <div class="project-links">
+                            <a href="#" aria-label="Repositório no GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="#" aria-label="Ver demonstração"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                    <h3>Projeto 2</h3>
+                    <p>Descrição breve do projeto: qual problema ele resolve e como foi construído.</p>
+                    <div class="tags">
+                        <span>Java</span><span>MySQL</span>
+                    </div>
+                </article>
+
+                <article class="card project-card">
+                    <div class="project-top">
+                        <i class="fa-solid fa-folder-open"></i>
+                        <div class="project-links">
+                            <a href="#" aria-label="Repositório no GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="#" aria-label="Ver demonstração"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                    <h3>Projeto 3</h3>
+                    <p>Descrição breve do projeto: qual problema ele resolve e como foi construído.</p>
+                    <div class="tags">
+                        <span>HTML</span><span>CSS</span><span>JS</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="contato" class="contact">
+            <p class="eyebrow eyebrow-center">// contato</p>
+            <h2 class="section-title">Vamos conversar?</h2>
+            <p class="contact-sub">Estou aberto a oportunidades, projetos e trocas de ideia.</p>
+
+            <div class="contatos">
+                <a href="mailto:guilherme.profissional@gmail.com" class="contact-email">
+                    <i class="fa-solid fa-envelope"></i> guilherme.profissional@gmail.com
+                </a>
+            </div>
+
+            <div class="contatos social-icons">
+                <a href="https://wa.me/qr/RU2EGFCPPZPFF1" target="_blank" rel="noopener" aria-label="WhatsApp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+
+                <a href="https://github.com/294242-blip" target="_blank" rel="noopener" aria-label="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/guilherme-rabelini-da-silva-817621419?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+
+                <a href="https://www.instagram.com/gui_rabelini?igsh=MThzeGR3ZGhremQ2cQ==" target="_blank" rel="noopener" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; <span id="year"></span> Guilherme Rabelini. Feito com <i class="fa-solid fa-heart"></i> e muito café.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
